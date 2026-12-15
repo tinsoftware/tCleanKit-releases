@@ -14,7 +14,7 @@ Trang sản phẩm: https://tinsoftware.net/app/tcleankit · Hỗ trợ: tinsoft
 
 > ✅ **Cam kết an toàn:** tCleanKit không dùng thủ thuật hù doạ ("phát hiện 3.000 lỗi"), không dọn registry, không tắt dịch vụ
 > Windows, không đụng tài liệu / ảnh / tin nhắn của bạn. Chỉ dọn **mục bạn chọn**, xem trước được **từng tệp**, ghi **nhật ký**
-> mỗi lần dọn. Xem mục 11.
+> mỗi lần dọn. Xem mục 12.
 
 ## Mục lục
 
@@ -25,16 +25,17 @@ Trang sản phẩm: https://tinsoftware.net/app/tcleankit · Hỗ trợ: tinsoft
 5. [Dung lượng](#5-dung-lượng)
 6. [AI & Lập trình](#6-ai--lập-trình)
 7. [Ứng dụng & Zalo](#7-ứng-dụng--zalo)
-8. [Phần mềm cũ](#8-phần-mềm-cũ)
-9. [Lịch sử & cách ly](#9-lịch-sử--cách-ly)
-10. [Cài đặt](#10-cài-đặt)
-11. [Mức an toàn & những gì không đụng tới](#11-mức-an-toàn--những-gì-không-đụng-tới)
-12. [Lịch dọn tự động & máy chủ](#12-lịch-dọn-tự-động--máy-chủ)
-13. [Trợ lý AI (MCP)](#13-trợ-lý-ai-mcp)
-14. [Bản dòng lệnh](#14-bản-dòng-lệnh)
-15. [Xử lý sự cố](#15-xử-lý-sự-cố)
-16. [Câu hỏi thường gặp](#16-câu-hỏi-thường-gặp)
-17. [Bản quyền Pro](#17-bản-quyền-pro)
+8. [Phần mềm](#8-phần-mềm)
+9. [Hệ thống](#9-hệ-thống)
+10. [Lịch sử & cách ly](#10-lịch-sử--cách-ly)
+11. [Cài đặt](#11-cài-đặt)
+12. [Mức an toàn & những gì không đụng tới](#12-mức-an-toàn--những-gì-không-đụng-tới)
+13. [Lịch dọn tự động & máy chủ](#13-lịch-dọn-tự-động--máy-chủ)
+14. [Trợ lý AI (MCP)](#14-trợ-lý-ai-mcp)
+15. [Bản dòng lệnh](#15-bản-dòng-lệnh)
+16. [Xử lý sự cố](#16-xử-lý-sự-cố)
+17. [Câu hỏi thường gặp](#17-câu-hỏi-thường-gặp)
+18. [Bản quyền Pro](#18-bản-quyền-pro)
 
 ## 1. Cài đặt & mở lần đầu
 
@@ -65,14 +66,16 @@ Thẻ đầu tiên là một **màn hình máy tính lớn** – mọi việc ch
    có tên mục đang quét. Bấm lại (hoặc **Esc**) để dừng.
 2. Quét xong, **màn hình bừa bộn**: giấy vụn, tệp TMP, hộp cache, khối model AI, bụi… nằm rải rác – càng nhiều rác càng bừa.
    Bảng bên cạnh ghi **tổng dung lượng dọn được** và các nhóm lớn nhất (Hệ thống, Trình duyệt, Rác AI…). Nút đổi thành
-   **DỌN NGAY** (xanh lá). Bấm **Xem chi tiết** để chọn từng mục trước (mục 4).
+   **DỌN NGAY** (xanh lá). Bấm **Xem chi tiết** để chọn từng mục trước (mục 4), **Quét lại** để quét lần nữa.
 3. **DỌN NGAY** → hộp thoại hỏi lại: bao nhiêu **xoá hẳn**, bao nhiêu vào **cách ly**, bao nhiêu chạy **lệnh dọn** của hệ thống,
    ứng dụng nào đang mở (mục của ứng dụng đó sẽ bỏ qua). Đồng ý thì **robot hút bụi** chạy dọc màn hình, hút từng món rác vào
    thùng, chỗ đã đi qua sáng sạch lại.
 4. **Màn hình sạch bong** – pháo giấy, lấp lánh, ghi **đã giải phóng bao nhiêu**, số tệp, phần đang cách ly. Có nút
    **Hoàn tác** (trả các tệp đang cách ly về chỗ cũ) và **Quét lại**.
 
-Dải trên cùng thẻ cho biết **dung lượng còn trống từng ổ** (thanh đỏ khi ổ đầy trên 90%) và **cách dọn** đang dùng.
+Dải trên cùng thẻ có **hình từng ổ đĩa**: phần trăm đã dùng, thanh dung lượng, còn trống bao nhiêu (đèn trên ổ xanh lá ·
+cam khi sắp đầy · đỏ khi đầy trên 90%). Rê chuột vào ổ để xem số phần trăm lớn và chi tiết đã dùng / trống / tổng. Bên phải
+là **cách dọn** đang dùng.
 
 > 💡 Hiệu ứng chỉ là cách thể hiện – số liệu là thật, đo từ ổ đĩa. Máy yếu hoặc muốn giao diện tĩnh thì tắt ở
 > Cài đặt › Chung › **Hiệu ứng thẻ Dọn dẹp**.
@@ -82,10 +85,12 @@ Dải trên cùng thẻ cho biết **dung lượng còn trống từng ổ** (th
 Bảng các **quy tắc dọn** chia theo nhóm: **Hệ thống · Trình duyệt · Ứng dụng & Zalo · Rác AI · Lập trình · Máy chủ**. Chỉ hiện
 quy tắc hợp với hệ điều hành đang chạy.
 
-- Cột **Mức**: **An toàn** (xanh) · **Cân nhắc** (cam) · **Chuyên gia** (đỏ) – xem mục 11.
+- Cột **Mức**: **An toàn** (xanh) · **Cân nhắc** (cam) · **Chuyên gia** (đỏ) – xem mục 12.
 - Cột **Dung lượng / Tệp**: sau khi quét. "chưa rõ" = mục chạy lệnh dọn của hệ thống (DISM, journalctl…) – hệ thống tự tính.
 - Cột **Ghi chú**: "cần quyền quản trị", "đóng Chrome trước"…
-- **Ô tích**: chọn mục để dọn. Tích dòng tên nhóm = chọn / bỏ cả nhóm. Mặc định chỉ chọn mục **An toàn**; **Chọn mặc định**
+- **Dạng cây**: mỗi nhóm một dòng (kèm số mục), bấm mũi tên / bấm đúp / phím ← → để **mở hoặc thu gọn**; hai nút mũi tên
+  trên thanh công cụ **mở hết / thu gọn hết**.
+- **Ô tích**: chọn mục để dọn. Tích dòng tên nhóm = chọn / bỏ cả nhóm (kể cả khi nhóm đang thu gọn). Mặc định chỉ chọn mục **An toàn**; **Chọn mặc định**
   đưa về như cũ, **Bỏ chọn hết** để tự chọn từ đầu. Lựa chọn được nhớ cho lần sau và cho lịch dọn tự động.
 - **Khung bên phải**: mục đang chọn **xoá gì**, **đường dẫn thật** trên máy này (nút **Mở thư mục**), **mẫu tên tệp**, tuổi tệp
   tối thiểu, ứng dụng nên đóng trước, và **Cách tự dọn bằng tay** – muốn tự làm không cần tCleanKit cũng được.
@@ -159,6 +164,24 @@ build cache), Xcode DerivedData, **ổ ảo WSL / Docker Desktop phình to** (ch
 
 ## 7. Ứng dụng & Zalo
 
+Thẻ có 3 trang: **Dung lượng ứng dụng** · **Zalo** · **Rác ứng dụng**.
+
+**Dung lượng ứng dụng** – tCleanKit **tự tìm** ứng dụng đang chiếm nhiều chỗ (tự đo lần đầu mở thẻ, chỉ đọc, không xoá gì):
+
+- **Ứng dụng phổ biến** theo loại: **Liên lạc** (Zalo, Telegram, Discord, Teams, Slack, Zoom, Viber, WhatsApp, Messenger…),
+  **Đa phương tiện** (Spotify, CapCut, Adobe, OBS, sao lưu iPhone), **Trò chơi** (Steam, Epic Games, Riot Games, Battle.net, EA app,
+  Ubisoft, GOG, Xbox, Garena, Roblox, Minecraft), **Trình duyệt** (Chrome, Edge, Firefox, Cốc Cốc, Brave, Opera), **Diệt virus**
+  (Microsoft Defender, Kaspersky, Avast / AVG, ESET, Bitdefender, Norton, McAfee, Malwarebytes, Bkav), **Đám mây & văn phòng**
+  (OneDrive, Google Drive, Dropbox, Outlook), **Lập trình & AI** (Docker, JetBrains, VS Code, Android SDK, Ollama, LM Studio).
+- **Tự phát hiện**: thư mục dữ liệu lớn khác (từ 300 MB) trong AppData / ProgramData (Linux: `~/.config`, `~/.local/share`,
+  `~/.cache`; macOS: `~/Library`) – tên gói Microsoft Store được rút gọn cho dễ đọc. Thư mục của ứng dụng đã gỡ cũng có thể nằm
+  ở đây (tệp còn sót).
+- Cột **Cách giảm dung lượng**: cách **đúng của chính ứng dụng** (VD Telegram › Quản lý bộ nhớ, Steam gỡ game / chuyển thư viện,
+  OneDrive *Tệp theo yêu cầu*, Outlook giảm thư giữ ngoại tuyến). Phần mềm diệt virus: dữ liệu nhận diện virus **không xoá** –
+  chỉ nên dùng **một** phần mềm diệt virus.
+- **Dọn rác của ứng dụng**: mở thẻ Chi tiết lọc sẵn các mục dọn của ứng dụng đang chọn. **Chuyển sang ổ khác…**: mở thẻ
+  Dung lượng, chọn sẵn mục (nếu ứng dụng có trong danh mục). Dấu **+** sau dung lượng: có thư mục cần quyền quản trị mới đo hết.
+
 **Zalo PC** thường chiếm hàng chục GB vì lưu mọi ảnh, video, tệp đã nhận. Bấm **Quét Zalo**:
 
 - Bảng trên: **Dữ liệu Zalo** (`%APPDATA%\ZaloPC`), bộ đệm (`%LOCALAPPDATA%\ZaloPC`), **Zalo Received Files** – dung lượng, số tệp,
@@ -174,19 +197,69 @@ build cache), Xcode DerivedData, **ổ ảo WSL / Docker Desktop phình to** (ch
 > ⚠️ Thoát hẳn Zalo (cả biểu tượng ở khay hệ thống) trước khi chuyển. Đường dẫn Zalo có thể thay đổi theo phiên bản Zalo – nếu
 > tCleanKit không thấy Zalo, gửi phản hồi cho tinsoftware.
 
-**Ứng dụng khác** – chia nhóm: **Ứng dụng liên lạc** (Zalo, Telegram Desktop, Discord, Microsoft Teams bản cổ điển),
+**Rác ứng dụng** – chia nhóm: **Ứng dụng liên lạc** (Zalo, Telegram Desktop, Discord, Microsoft Teams bản cổ điển),
 **Đa phương tiện** (Spotify, Adobe Media Cache, CapCut), **Trò chơi** (bộ đệm trang web Steam, Epic Games Launcher, shader của
 game Steam, bộ nhớ đệm đồ hoạ DirectX / NVIDIA / AMD) và **Ứng dụng khác** (Microsoft Office). Chỉ dọn **bộ nhớ đệm** – dữ liệu
 tài khoản, tin nhắn, dự án, game đã cài **không bị đụng tới**. Mục của ứng dụng **đang mở** sẽ tự bỏ qua. VS Code nằm ở nhóm
 Lập trình.
 
-## 8. Phần mềm cũ
+## 8. Phần mềm
 
-Phần mềm lâu không cập nhật thường có **lỗ hổng bảo mật**. Bấm **Kiểm tra bản mới**: tCleanKit hỏi trình quản lý gói chính thức
+Thẻ có 2 trang: **Đã cài đặt** · **Cập nhật**.
+
+**Đã cài đặt** – danh sách phần mềm trên máy (tự đọc lần đầu mở thẻ, chỉ đọc) kèm **dung lượng cài đặt** từng phần mềm và
+**Tổng dung lượng cài đặt**. Dung lượng cài đặt là phần mềm chiếm trên ổ đĩa theo **trình cài đặt khai báo** (Windows:
+*EstimatedSize* – cùng số Windows hiện ở Cài đặt › Ứng dụng; Linux: *Installed-Size* của gói), không khai báo thì tCleanKit
+**đo thư mục cài đặt**; chưa tính dữ liệu người dùng (xem Ứng dụng › Dung lượng ứng dụng). Mặc định xếp theo dung lượng – bấm
+tiêu đề cột **Phần mềm** / **Ngày cài** để xếp theo tên / mới cài. Linux: chỉ hiện **ứng dụng** (gói có biểu tượng trong menu),
+tích **Cả gói hệ thống** để xem cả thư viện.
+
+**Gỡ cài đặt…** (Windows): chọn phần mềm → tCleanKit hỏi lại → chạy **đúng trình gỡ chính thức** của nhà phát triển (như bấm Gỡ
+cài đặt trong Cài đặt Windows; phần mềm cài bằng MSI dùng `msiexec /X`). Làm theo hướng dẫn trên màn hình – Windows có thể hỏi quyền
+quản trị. tCleanKit chờ đến khi phần mềm thật sự biến khỏi danh sách (nút ✕ để thôi chờ), rồi tự tìm **tệp còn sót**:
+
+- **thư mục cài đặt** còn lại; thư mục **trùng tên phần mềm** hoặc **nhà phát hành › tên phần mềm** trong Program Files, AppData
+  (Roaming, Local, LocalLow), ProgramData; **lối tắt** còn lại trong menu Start;
+- bỏ qua thư mục trùng tên **phần mềm khác còn cài** và không đi theo liên kết thư mục;
+- **khoá registry** còn sót chỉ **báo** cho biết – tCleanKit không xoá registry (mục 12).
+
+Kiểm tra bảng **Tệp còn sót** (bỏ tích mục còn cần) → **Dọn tệp còn sót**: tệp vào **cách ly**, hoàn tác được ở Lịch sử & cách ly.
+Linux / macOS: **Gỡ cài đặt…** hiện lệnh của hệ điều hành (VD `sudo apt remove …`, `flatpak uninstall …`) để bạn tự chạy; gỡ xong
+bấm **Quét** – tCleanKit tự tìm tệp còn sót trong `~/.config`, `~/.local/share`, `~/.cache` (macOS: `~/Library`).
+
+**Cập nhật** – phần mềm lâu không cập nhật thường có **lỗ hổng bảo mật**. Bấm **Kiểm tra bản mới**: tCleanKit hỏi trình quản lý gói chính thức
 của hệ điều hành – **winget** (Windows), **apt** (Ubuntu / Debian), **Homebrew** (macOS) – và liệt kê phần mềm có bản mới. Tích
 mục cần cập nhật → **Cập nhật mục đã tích**. Bộ cài tải từ nguồn của nhà phát triển, trình quản lý gói kiểm tra mã băm.
 
-## 9. Lịch sử & cách ly
+## 9. Hệ thống
+
+Thẻ có 2 trang: **Ứng dụng cài sẵn** · **Khởi động cùng máy**.
+
+**Ứng dụng cài sẵn** (Windows 10 / 11) – ứng dụng Microsoft Store đi kèm Windows hoặc hãng máy cài sẵn (Clipchamp, Tin tức,
+Thời tiết, Solitaire, Xbox, Copilot, McAfee dùng thử, công cụ Dell / HP / Lenovo…). tCleanKit đọc danh sách bằng
+`Get-AppxPackage` (chỉ đọc, tự chạy lần đầu mở thẻ) và cho **lời khuyên từng mục**:
+
+| Lời khuyên | Ý nghĩa | Ví dụ |
+|---|---|---|
+| **Gỡ được** | Không ảnh hưởng gì nếu bạn không dùng. | Clipchamp, Tin tức, Thời tiết, Solitaire, Mẹo, Trợ giúp, Feedback Hub, Teams cá nhân, ứng dụng quảng cáo, diệt virus dùng thử |
+| **Cân nhắc** | Gỡ được, nhưng đọc lời khuyên trước – có thể bạn đang dùng. | Xbox, Game Bar, Copilot, Outlook mới, Liên kết điện thoại, Tiện ích (Widgets), Media Player, công cụ của hãng máy |
+| **Nên giữ** | Không cho gỡ – Windows hoặc tính năng khác cần. | Microsoft Store, Trình cài ứng dụng (winget), Bảo mật Windows, bộ giải mã ảnh / video, đăng nhập Xbox, bảng điều khiển âm thanh / đồ hoạ |
+
+Mặc định chỉ hiện **Gỡ được** và **Cân nhắc**; tích **Hiện tất cả** để xem cả mục **Nên giữ** và ứng dụng **ngoài danh mục**
+(tra cứu tên gói trước khi gỡ). Bấm một dòng – thanh trạng thái hiện đủ lời khuyên.
+
+**Gỡ cho tài khoản này…** chạy `Remove-AppxPackage` của Windows – **chỉ cho tài khoản đang đăng nhập**: tài khoản khác và bộ cài
+Windows không đổi, không tắt dịch vụ, không sửa registry. Dữ liệu riêng của ứng dụng trên máy bị xoá cùng. Muốn dùng lại: chọn dòng
+→ **Mở trong Store** → Cài đặt. Nói thật: gỡ ứng dụng cài sẵn thường chỉ lấy lại **vài trăm MB** – lợi ích chính là menu Start
+gọn hơn, bớt thông báo và tiến trình chạy nền. Bản cập nhật lớn của Windows đôi khi cài lại vài ứng dụng.
+
+**Khởi động cùng máy** – danh sách ứng dụng tự chạy khi bật máy / đăng nhập (càng nhiều, máy khởi động càng chậm), kèm trạng thái
+**Đang bật / Đã tắt** và nơi ghi (khoá Run, thư mục Startup; Linux: `~/.config/autostart`; macOS: LaunchAgents). **Chỉ xem** –
+tắt / bật trong **Cài đặt › Ứng dụng › Khởi động** (nút **Mở Cài đặt › Khởi động**) hoặc Trình quản lý tác vụ; tCleanKit không
+sửa registry. Thường nên tắt: trình cập nhật, ứng dụng chat, Steam / Epic; nên giữ: diệt virus, driver âm thanh / bàn di chuột,
+OneDrive nếu bạn cần đồng bộ.
+
+## 10. Lịch sử & cách ly
 
 Mỗi lần dọn (bằng tay, tự động, dòng lệnh, trợ lý AI) được ghi lại: thời gian, nguồn, dung lượng đã dọn, giải phóng ngay, đang
 cách ly, số tệp, số mục bỏ qua. Khung dưới hiện **nhật ký CSV** của lần dọn đang chọn (từng tệp: thao tác, kích thước, quy tắc).
@@ -198,18 +271,18 @@ cách ly, số tệp, số mục bỏ qua. Khung dưới hiện **nhật ký CSV
   lần dọn cũ hơn số ngày giữ.
 - Tệp **xoá hẳn** (mục An toàn) và **lệnh dọn** của hệ thống (DISM, journalctl, docker prune) không hoàn tác được.
 
-## 10. Cài đặt
+## 11. Cài đặt
 
 - **Chung:** ngôn ngữ, cỡ chữ, hiệu ứng thẻ Dọn dẹp, ô giới thiệu app tinsoftware, cập nhật tCleanKit (tự kiểm tra / tự tải &
   cài, proxy), **bộ quy tắc dọn** (tự tải bộ mới – thêm đường dẫn rác của ứng dụng mới mà không cần cập nhật app), bản quyền Pro.
 - **Dọn dẹp & an toàn:** **cách dọn** – *Theo mức an toàn* (khuyên dùng: An toàn xoá hẳn, Cân nhắc / Chuyên gia vào cách ly) ·
   *Luôn cách ly trước* · *Vào Thùng rác* · *Xoá hẳn*; số ngày giữ cách ly; **danh sách loại trừ** (không bao giờ quét / dọn – VD
   thư mục dự án); thư mục model AI tự thêm; thư mục dữ liệu.
-- **Lịch tự động** (Pro): mục 12.
-- **Trợ lý AI (MCP):** mục 13.
+- **Lịch tự động** (Pro): mục 13.
+- **Trợ lý AI (MCP):** mục 14.
 - **Ứng dụng liên kết:** tìm & mở các app tinsoftware khác trên máy (tFolderAudit, tNetKit, tVideoAuto) – giống hệt ở mọi app tKit.
 
-## 11. Mức an toàn & những gì không đụng tới
+## 12. Mức an toàn & những gì không đụng tới
 
 | Mức | Ý nghĩa | Cách dọn mặc định |
 |---|---|---|
@@ -220,13 +293,15 @@ cách ly, số tệp, số mục bỏ qua. Khung dưới hiện **nhật ký CSV
 tCleanKit **không bao giờ**:
 
 - dọn **registry** ("sửa lỗi registry" không làm máy nhanh hơn và có thể làm hỏng Windows – Microsoft không hỗ trợ việc này);
-- tắt dịch vụ, gỡ ứng dụng, xoá điểm khôi phục, chỉnh driver;
+- tắt dịch vụ, xoá điểm khôi phục, chỉnh driver; **tự gỡ** phần mềm – chỉ gỡ khi **bạn bấm Gỡ cài đặt**, và luôn bằng **trình gỡ
+  chính thức** của phần mềm / Windows (mục 8); tệp còn sót dọn vào cách ly, registry còn sót chỉ báo; ứng dụng cài sẵn chỉ gỡ khi
+  bạn bấm, bằng `Remove-AppxPackage` cho tài khoản hiện tại, cài lại được từ Microsoft Store (mục 9);
 - đụng **tài liệu, ảnh, tin nhắn, mật khẩu, cookie, lịch sử, dấu trang** trình duyệt;
 - xoá tệp đang mở, tệp mới hơn tuổi tối thiểu của quy tắc, tệp trong **danh sách loại trừ**, đi theo **liên kết thư mục**
   (symlink / junction) ra ngoài thư mục của quy tắc;
 - gửi kết quả quét về tinsoftware – mọi thứ chạy và lưu **trên máy này**.
 
-## 12. Lịch dọn tự động & máy chủ
+## 13. Lịch dọn tự động & máy chủ
 
 **Lịch dọn tự động** (Pro) – Cài đặt › Lịch tự động: chọn hằng ngày / tuần / tháng, giờ chạy, chỉ khi máy rảnh, chỉ khi cắm sạc,
 chỉ khi ổ hệ thống còn dưới N% trống → **Đặt lịch**. Hệ điều hành tự chạy `tCleanKit-cli --auto` (Windows **Task Scheduler** –
@@ -237,7 +312,7 @@ thư mục `tinsoftware`, Linux **systemd** user timer, macOS **launchd**) – k
 Remote Desktop), nhật ký IIS cũ hơn 30 ngày, ERRORLOG cũ của SQL Server, dọn WSUS (`Invoke-WsusServerCleanup`), báo cáo nhật ký
 giao dịch Exchange (chỉ báo – dọn đúng cách bằng sao lưu đầy đủ). Chạy với quyền quản trị.
 
-## 13. Trợ lý AI (MCP)
+## 14. Trợ lý AI (MCP)
 
 tCleanKit có **máy chủ MCP** (Model Context Protocol) để Claude Desktop, VS Code, Cursor… xem tình trạng ổ đĩa, quét rác, giải
 thích quy tắc, kho model AI, phần mềm cũ, lịch sử dọn – ngay trong cuộc trò chuyện. Trợ lý AI tự chạy `tCleanKit-cli --mcp`, không
@@ -260,7 +335,7 @@ Dọn qua trợ lý AI luôn **2 bước**: trợ lý gọi `plan_clean` → nh�
 đồng ý thì trợ lý mới gọi `clean_confirm` với đúng mã đó. Tắt **Cho trợ lý AI dọn & hoàn tác** thì trợ lý chỉ xem. Dữ liệu chỉ
 đi tới trợ lý AI bạn dùng, không qua tinsoftware.
 
-## 14. Bản dòng lệnh
+## 15. Bản dòng lệnh
 
 `tCleanKit-cli` (Windows `tCleanKit-cli.exe`) làm được mọi việc của app: quét, dọn, hoàn tác, Zalo, model AI, phần mềm cũ, lịch,
 MCP. Xem **Hướng dẫn dòng lệnh** (nút ở đầu cửa sổ Hướng dẫn).
@@ -272,7 +347,7 @@ tCleanKit-cli --history
 tCleanKit-cli --undo 20261215-093000
 ```
 
-## 15. Xử lý sự cố
+## 16. Xử lý sự cố
 
 - **Mục ghi "cần quyền quản trị"**: Windows – chuột phải `tCleanKit.exe` › Run as administrator. Linux – `sudo tCleanKit-cli --clean …`.
 - **Mục ghi "đóng … trước"**: ứng dụng đang mở giữ tệp – đóng ứng dụng (cả biểu tượng ở khay hệ thống) rồi **Quét lại**.
@@ -282,7 +357,7 @@ tCleanKit-cli --undo 20261215-093000
 - **Phần mềm diệt virus cảnh báo**: app xoá nhiều tệp trong thời gian ngắn – chọn Cho phép. Bản phát hành chính thức tải từ
   GitHub Releases của tinsoftware, có mã SHA-256.
 
-## 16. Câu hỏi thường gặp
+## 17. Câu hỏi thường gặp
 
 - **Xoá cache trình duyệt có bị đăng xuất không?** Không – tCleanKit chỉ xoá thư mục *Cache / Code Cache / GPUCache*, không xoá
   cookie, mật khẩu, lịch sử.
@@ -290,10 +365,10 @@ tCleanKit-cli --undo 20261215-093000
   duyệt, ứng dụng chậm hơn lúc đầu.
 - **Dọn rác có làm máy nhanh hơn?** Chủ yếu là **lấy lại dung lượng**. Máy chỉ nhanh hơn rõ khi ổ hệ thống **gần đầy** (dưới 10–15%
   trống) – lúc đó Windows không còn chỗ cho bộ nhớ ảo, cập nhật.
-- **Có dọn registry không?** Không, và không nên dùng công cụ nào làm việc đó – mục 11.
+- **Có dọn registry không?** Không, và không nên dùng công cụ nào làm việc đó – mục 12.
 - **Có cần tắt tCleanKit chạy nền?** tCleanKit không chạy nền. Lịch tự động do hệ điều hành gọi bản dòng lệnh rồi thoát.
 
-## 17. Bản quyền Pro
+## 18. Bản quyền Pro
 
 Miễn phí mãi mãi: quét & dọn tay mọi nhóm rác (trừ nhóm Máy chủ), cách ly & hoàn tác, Zalo, phần mềm cũ, MCP chỉ xem, bản dòng
 lệnh. **Pro** (dùng thử 30 ngày): lịch dọn tự động, gói máy chủ (RDS, IIS, SQL Server, WSUS, Exchange), gộp model AI trùng, cho
