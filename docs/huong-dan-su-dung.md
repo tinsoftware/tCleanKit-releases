@@ -40,8 +40,10 @@ Trang sản phẩm: https://tinsoftware.net/app/tcleankit · Hỗ trợ: tinsoft
 ## 1. Cài đặt & mở lần đầu
 
 - **Windows:** giải nén file zip rồi chạy `tCleanKit.exe`. Không cần cài đặt. Dọn tệp của chính bạn **không cần quyền quản
-  trị**; một số mục hệ thống (Windows Update, WinSxS, Prefetch, tệp tạm của Windows) cần **chạy với quyền quản trị** – tCleanKit
-  ghi rõ "cần quyền quản trị" ở các mục đó và tự bỏ qua nếu không có quyền.
+  trị**; một số mục hệ thống (Windows Update, WinSxS, Prefetch, tệp tạm của Windows) cần **quyền quản trị** – tCleanKit
+  ghi rõ "cần quyền quản trị" ở các mục đó và tự bỏ qua nếu không có quyền. Khi cần, bấm nút cam **Chạy quyền quản trị** trên
+  thanh đầu: tCleanKit mở lại chính nó qua hộp thoại UAC của Windows, ở đúng thẻ đang xem. tCleanKit **không bao giờ tự** nâng
+  quyền – chỉ khi bạn bấm. Đang có quyền, nút chuyển xanh **Quyền quản trị**.
 - **Linux:** giải nén rồi chạy `tCleanKit`. Mục nhật ký hệ thống / gói apt cần `sudo` (chạy bản dòng lệnh bằng `sudo`).
 - **macOS:** giải nén rồi mở `tCleanKit.app`.
 
@@ -77,6 +79,10 @@ Dải trên cùng thẻ có **hình từng ổ đĩa**: phần trăm đã dùng,
 cam khi sắp đầy · đỏ khi đầy trên 90%). Rê chuột vào ổ để xem số phần trăm lớn và chi tiết đã dùng / trống / tổng. Bên phải
 là **cách dọn** đang dùng.
 
+Hai bên màn hình lớn là **các app tKit khác** của tinsoftware (lục giác): bên trái **tFolderAudit**, **tNetKit**; bên phải
+**tBox**, **tVideoAuto**. Bấm: app đã có trên máy (chấm xanh) thì **mở app**, chưa có thì mở **trang giới thiệu**; tBox mở
+kho tiện ích trên trình duyệt. Cửa sổ hẹp thì các lục giác tự ẩn.
+
 > 💡 Hiệu ứng chỉ là cách thể hiện – số liệu là thật, đo từ ổ đĩa. Máy yếu hoặc muốn giao diện tĩnh thì tắt ở
 > Cài đặt › Chung › **Hiệu ứng thẻ Dọn dẹp**.
 
@@ -88,12 +94,15 @@ quy tắc hợp với hệ điều hành đang chạy.
 - Cột **Mức**: **An toàn** (xanh) · **Cân nhắc** (cam) · **Chuyên gia** (đỏ) – xem mục 12.
 - Cột **Dung lượng / Tệp**: sau khi quét. "chưa rõ" = mục chạy lệnh dọn của hệ thống (DISM, journalctl…) – hệ thống tự tính.
 - Cột **Ghi chú**: "cần quyền quản trị", "đóng Chrome trước"…
-- **Dạng cây**: mỗi nhóm một dòng (kèm số mục), bấm mũi tên / bấm đúp / phím ← → để **mở hoặc thu gọn**; hai nút mũi tên
+- **Sắp xếp**: bấm **tiêu đề cột** để xếp theo cột đó (mục xếp trong từng nhóm; theo Dung lượng thì nhóm cũng xếp theo tổng),
+  bấm lại để đổi chiều. Mọi bảng trong tCleanKit đều xếp được như vậy.
+- **Dạng cây**: mỗi nhóm một dòng chữ đậm (kèm số mục), bấm mũi tên / bấm đúp / phím ← → để **mở hoặc thu gọn**; hai nút mũi tên
   trên thanh công cụ **mở hết / thu gọn hết**.
 - **Ô tích**: chọn mục để dọn. Tích dòng tên nhóm = chọn / bỏ cả nhóm (kể cả khi nhóm đang thu gọn). Mặc định chỉ chọn mục **An toàn**; **Chọn mặc định**
   đưa về như cũ, **Bỏ chọn hết** để tự chọn từ đầu. Lựa chọn được nhớ cho lần sau và cho lịch dọn tự động.
 - **Khung bên phải**: mục đang chọn **xoá gì**, **đường dẫn thật** trên máy này (nút **Mở thư mục**), **mẫu tên tệp**, tuổi tệp
-  tối thiểu, ứng dụng nên đóng trước, và **Cách tự dọn bằng tay** – muốn tự làm không cần tCleanKit cũng được.
+  tối thiểu, ứng dụng nên đóng trước, và **Cách tự dọn bằng tay** – muốn tự làm không cần tCleanKit cũng được. Sau khi quét,
+  nút **Dọn mục này** chỉ dọn riêng mục đang xem (hỏi lại trước, các mục khác đã chọn không bị đụng tới).
 - Ô **Lọc** (Ctrl+F): gõ tên ứng dụng (VD `zalo`, `chrome`, `docker`).
 
 Một vài mục tiêu biểu:
@@ -299,6 +308,7 @@ tCleanKit **không bao giờ**:
 - đụng **tài liệu, ảnh, tin nhắn, mật khẩu, cookie, lịch sử, dấu trang** trình duyệt;
 - xoá tệp đang mở, tệp mới hơn tuổi tối thiểu của quy tắc, tệp trong **danh sách loại trừ**, đi theo **liên kết thư mục**
   (symlink / junction) ra ngoài thư mục của quy tắc;
+- **tự chạy quyền quản trị** – chỉ nâng quyền khi bạn bấm **Chạy quyền quản trị** (qua hộp thoại UAC của Windows);
 - gửi kết quả quét về tinsoftware – mọi thứ chạy và lưu **trên máy này**.
 
 ## 13. Lịch dọn tự động & máy chủ
@@ -349,7 +359,7 @@ tCleanKit-cli --undo 20261215-093000
 
 ## 16. Xử lý sự cố
 
-- **Mục ghi "cần quyền quản trị"**: Windows – chuột phải `tCleanKit.exe` › Run as administrator. Linux – `sudo tCleanKit-cli --clean …`.
+- **Mục ghi "cần quyền quản trị"**: Windows – bấm **Chạy quyền quản trị** trên thanh đầu (hoặc chuột phải `tCleanKit.exe` › Run as administrator). Linux – `sudo tCleanKit-cli --clean …`.
 - **Mục ghi "đóng … trước"**: ứng dụng đang mở giữ tệp – đóng ứng dụng (cả biểu tượng ở khay hệ thống) rồi **Quét lại**.
 - **Dọn xong ổ vẫn đầy**: phần vào **cách ly** chưa giải phóng chỗ cho tới khi xả (thẻ Lịch sử & cách ly › Xả cách ly). Xem thêm
   thẻ AI & Lập trình (model AI, ổ ảo WSL) và Zalo – thường là phần lớn nhất. Tìm tệp lớn theo thư mục: dùng **tFolderAudit**.
